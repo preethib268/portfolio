@@ -1,0 +1,7 @@
+{
+  "/": { "title": "B. Preethi — AI, Data Analytics and Cloud portfolio", "description": "Portfolio of B. Preethi, a BCA student in Bengaluru building projects in Python, data analytics, AI and cloud." },
+  "/projects/smart-complaint-management": { "title": "Smart Complaint Management System — B. Preethi", "description": "Case study: AI-assisted complaint triage built with Python, Flask, MySQL and the Gemini API." },
+  "/projects/studymate": { "title": "StudyMate — B. Preethi", "description": "Case study: explainable answerability detection for study notes, built with Python, Gradio and scikit-learn." },
+  "/projects/ai-resume-builder": { "title": "AI Resume Builder — B. Preethi", "description": "Case study: a Streamlit app that turns one form into a resume, cover letter and portfolio summary." },
+  "/projects/cloud-analytics": { "title": "Cloud-Based Analytics Solution — B. Preethi", "description": "Case study: datasets in Amazon S3 visualised with Amazon QuickSight dashboards." }
+}
